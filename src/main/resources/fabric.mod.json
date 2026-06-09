@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "horror_cam",
+	"version": "${version}",
+	"name": "Horror Cam",
+	"description": "Turns first-person Minecraft into a shaky VHS horror camera.",
+	"authors": ["Titanitus"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.horrorcam.client.HorrorCamClient"]
+	},
+	"mixins": ["horror_cam.client.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
