@@ -4,7 +4,9 @@ Horror Cam is a client-side Fabric mod for Minecraft 1.21.11 that turns first-pe
 
 ## Features
 
-- Subtle handheld camera sway and shake
+- Strong handheld camera sway and shake
+- Fixed 60-degree first-person FOV
+- Smooth left/right camera lean while strafing
 - Dark vignette and desaturated tint
 - Animated VHS scanlines, noise, and tracking glitches
 - Blinking `REC` light and camcorder timestamp

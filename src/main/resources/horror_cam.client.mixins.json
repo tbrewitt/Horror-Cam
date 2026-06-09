@@ -2,7 +2,7 @@
 	"required": true,
 	"package": "com.horrorcam.mixin.client",
 	"compatibilityLevel": "JAVA_21",
-	"client": ["CameraMixin"],
+	"client": ["CameraMixin", "GameRendererMixin"],
 	"injectors": {
 		"defaultRequire": 1
 	}
